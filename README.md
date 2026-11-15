@@ -11,8 +11,11 @@ Engineering student at ESIEA focused on automating networks and securing infrast
 #### 🛠️ Stack
 
 **Networking:** Cisco IOS · Huawei · Ekinops · OSPF / EIGRP · VLAN / STP · ACL / NAT · Containerlab · FRRouting · FakeNOS
+
 **Automation & IaC:** Ansible · Molecule · Terraform · Python · Bash
+
 **Security / DevSecOps:** Linux hardening · Lynis · Fail2ban · auditd · UFW · tfsec · Checkov · gitleaks · ansible-lint · Zero Trust · threat modeling
+
 **Cloud & Ops:** AWS (VPC, EC2, ALB, WAF) · Docker · Prometheus · Grafana · Alertmanager · Nginx · GitHub Actions · GitLab CI
 
 ---
