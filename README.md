@@ -36,7 +36,7 @@ Engineering student at ESIEA and MSc Cybersecurity Management & Consulting (ESIE
 | Project | Contribution | Stack |
 |---|---|---|
 | [stratoweave/sorespo](https://github.com/stratoweave/sorespo/pull/394) *(Merged)* | Added Huawei NE40E 8.22.0 VRP support (34 YANG modules, schema filtering, BaseConfig / BBInterface / VrfInterface RFS, offline tests & notconf lab validation) | Acton · YANG / NETCONF · Huawei VRP · yanglint |
-| [network-analytics/NetCalyx](https://github.com/network-analytics/NetCalyx/pull/121) *(Approved 1/2)* | Aligned Rust YANG-Push telemetry parser & fixtures with IETF `draft-ietf-nmop-yang-message-broker-integration` (`telemetry-message-06`, 29/29 CI) | Rust · YANG-Push · IETF NMOP |
+| [network-analytics/NetCalyx](https://github.com/network-analytics/NetCalyx/pull/121) *(Merged)* | Aligned Rust YANG-Push telemetry parser & fixtures with IETF `draft-ietf-nmop-message-broker-telemetry-message-06` (Closes #120) | Rust · YANG-Push · IETF NMOP |
 | [agentic-network-management/agent-schema-interfaces](https://github.com/agentic-network-management/agent-schema-interfaces/pull/1) | Added JSON Schema & RFC 8785 JCS / SHA-256 digest validator, test vectors and CI workflow (AINETOPS) | JSON Schema · JCS / SHA-256 · Python · GitHub Actions |
 | [tech4biz-yasha/agent-memory-integrity](https://github.com/tech4biz-yasha/agent-memory-integrity/pull/17) | Integrated NetOps Copilot's keyed & anchored HMAC-SHA256 journal into the IETF BMWG `agmi` conformance scorecard | IETF BMWG `agmi` · HMAC-SHA256 · Python |
 
